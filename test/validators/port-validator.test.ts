@@ -2,7 +2,7 @@ import { isValidPort, isWellKnownPort } from '../../src/validators/port-validato
 
 describe('isValidPort', () => {
   it('acepta un puerto común como 8080', () => {
-    expect(isValidPort(8080)).toBe(false);
+    expect(isValidPort(8080)).toBe(true);
   });
 
   it('acepta el límite inferior (1)', () => {
